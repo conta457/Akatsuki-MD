@@ -1,0 +1,22 @@
+{
+  "name": "akatsuki-md",
+  "version": "19.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Jogos, aventuras e multimídia",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/escarlate-bootstrap.js",
+    "check": "node --check src/escarlate-audio.js && node --check src/escarlate-banners.js && node --check src/escarlate-bootstrap.js && node --check src/escarlate-brand.js && node --check src/escarlate-build.js && node --check src/escarlate-commands.js && node --check src/escarlate-connection.js && node --check src/escarlate-core.js && node --check src/escarlate-database.js && node --check src/escarlate-dispatch.js && node --check src/escarlate-doctor.js && node --check src/escarlate-extended.js && node --check src/escarlate-extras.js && node --check src/escarlate-features.js && node --check src/escarlate-identity.js && node --check src/escarlate-linkfilter.js && node --check src/escarlate-login.js && node --check src/escarlate-media.js && node --check src/escarlate-native.js && node --check src/escarlate-technology.js && node --check src/escarlate-utilities.js && node --check src/escarlate-group-events.js && node --check src/escarlate-administration.js && node --check src/escarlate-independent.js && node --check src/escarlate-expansion.js && node --check src/escarlate-permissions.js && node --check src/escarlate-terminal.js && node --check src/escarlate-profiles.js && node --check src/escarlate-exclusive.js",
+    "doctor": "node src/escarlate-doctor.js",
+    "build": "node src/escarlate-build.js"
+  },
+  "dependencies": {
+    "baileys": "7.0.1",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "0.12.0",
+    "mysql2": "^3.14.0"
+  }
+}
